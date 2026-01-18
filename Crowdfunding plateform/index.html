@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrowdFund PW_IOI - Trusted Crowdfunding Platform</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">
+    <i class="fas fa-hands-helping"></i>
+    CrowdFund PW-IOI
+  </div>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <div class="header-content">
+    <nav id="mainNav">
+      <a href="#how-it-works">How it Works</a>
+      <a href="#campaigns">Campaigns</a>
+      <a href="#trust">Why Trust Us</a>
+      <a href="#start-campaign" onclick="openStartCampaign()">Start Campaign</a>
+    </nav>
+    <div class="header-buttons">
+      <button class="donate-btn" onclick="openDonate()">
+        <i class="fas fa-heart"></i> Donate
+      </button>
+      <button class="start-btn"  >
+        <i class="fas fa-rocket"></i> Start Campaign</a>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="slide" style="background-image:url('src/Medical-Banner.jpg')"></div>
+  <div class="slide" style="background-image:url('src/2.jpeg')"></div>
+  <div class="slide" style="background-image:url('src/3.jpeg')"></div>
+  <div class="slide" style="background-image:url('src/4.jpeg')"></div>
+
+  <div class="overlay health" id="overlay"></div>
+
+  <div class="hero-content">
+    <div class="badge" id="badge">Health & Medical</div>
+    <h1 id="title">When people come together, miracles happen</h1>
+    <p id="desc">India's most trusted crowdfunding platform for medical emergencies, education, startups & social causes</p>
+    <div class="cta-group">
+      <button class="primary" onclick="openDonate()">
+        <i class=""></i> ₹ Donate Now
+      </button>
+      <button class="secondary" onclick="scrollToCampaigns()">
+        <i class="fas fa-search"></i> Browse Campaigns
+      </button>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><h3>₹500Cr+</h3><span>Raised</span></div>
+    <div class="stat"><h3>1M+</h3><span>Donors</span></div>
+    <div class="stat"><h3>50k+</h3><span>Campaigns</span></div>
+    <div class="stat"><h3>98%</h3><span>Success Rate</span></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works" id="how-it-works">
+  <h2>How Crowdfunding Works</h2>
+  <p class="sub">Simple steps. Real impact. Complete transparency. Start your fundraiser in just 5 minutes.</p>
+  <div class="steps">
+    <div class="step">
+      <span>01</span>
+      <h3>Start a Campaign</h3>
+      <p>Create a fundraiser for medical emergencies, education, startups or social causes. It takes less than 5 minutes.</p>
+    </div>
+    <div class="step">
+      <span>02</span>
+      <h3>Share With People</h3>
+      <p>Share your story with friends, family, and the community through social media, WhatsApp and email.</p>
+    </div>
+    <div class="step">
+      <span>03</span>
+      <h3>Receive Donations</h3>
+      <p>People donate securely using UPI, credit cards, debit cards, net banking and other trusted payment methods.</p>
+    </div>
+    <div class="step">
+      <span>04</span>
+      <h3>Withdraw Securely</h3>
+      <p>Funds are transferred directly to your bank account within 24 hours. No hidden charges or fees.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CAMPAIGNS -->
+<section class="campaign-section" id="campaigns">
+
+    <h2>Featured Campaigns</h2>
+    <p class="sub">Support causes that matter and make a real difference.</p>
+
+    <div class="campaign-grid">
+      <!-- Campaign 1 -->
+      <div class="campaign-card">
+        <div class="campaign-image">
+          <img src="src/c1.jpeg" alt="Help Rahul Beat Cancer">
+          <div class="campaign-category health-badge">Health</div>
+        </div>
+        <div class="campaign-content">
+          <h3>Help Rahul Beat Cancer - Liver Transplant Needed</h3>
+          <p class="campaign-description">
+            26-year-old Rahul needs an urgent liver transplant. His family has exhausted all savings. Your support can save his life.
+          </p>
+          <div class="campaign-meta">
+            <div><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</div>
+            <div><i class="fas fa-heart"></i> 420 donors</div>
+          </div>
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="raised-amount">₹3,50,000</span>
+              <span class="goal-amount">of ₹5,00,000</span>
+            </div>
+            <div class="progress">
+              <span class="progress-bar" style="width:70%;"></span>
+            </div>
+          </div>
+          <div class="campaign-footer">
+            <div class="days-left"><i class="fas fa-clock"></i> 12 days left</div>
+            <button>Donate Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Campaign 2 -->
+      <div class="campaign-card">
+        <div class="campaign-image">
+          <img src="src/c2.jpeg" alt="Eco-Friendly Packaging">
+          <div class="campaign-category startup-badge">Startup</div>
+        </div>
+        <div class="campaign-content">
+          <h3>Eco-Friendly Packaging - Sustainable Alternative to Plastic</h3>
+          <p class="campaign-description">
+            Revolutionary biodegradable packaging made from agricultural waste. Help us launch our pilot production unit.
+          </p>
+          <div class="campaign-meta">
+            <div><i class="fas fa-map-marker-alt"></i> Bangalore, Karnataka</div>
+            <div><i class="fas fa-heart"></i> 210 donors</div>
+          </div>
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="raised-amount">₹2,10,000</span>
+              <span class="goal-amount">of ₹4,50,000</span>
+            </div>
+            <div class="progress">
+              <span class="progress-bar" style="width:46.7%;"></span>
+            </div>
+          </div>
+          <div class="campaign-footer">
+            <div class="days-left"><i class="fas fa-clock"></i> 28 days left</div>
+            <button>Donate Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Campaign 3 -->
+      <div class="campaign-card">
+        <div class="campaign-image">
+          <img src="src/c4.jpg" alt="Hope Children's Home">
+          <div class="campaign-category social-badge">Social</div>
+        </div>
+        <div class="campaign-content">
+          <h3>Hope Children's Home - Food, Education & Shelter</h3>
+          <p class="campaign-description">
+            Support 45 orphaned children with food, education, clothing and medical care. Help us build a better future for them.
+          </p>
+          <div class="campaign-meta">
+            <div><i class="fas fa-map-marker-alt"></i> Delhi, NCR</div>
+            <div><i class="fas fa-heart"></i> 560 donors</div>
+          </div>
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="raised-amount">₹4,00,000</span>
+              <span class="goal-amount">of ₹6,50,000</span>
+            </div>
+            <div class="progress">
+              <span class="progress-bar" style="width:61.5%;"></span>
+            </div>
+          </div>
+          <div class="campaign-footer">
+            <div class="days-left"><i class="fas fa-clock"></i> 18 days left</div>
+            <button>Donate Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="view-all">
+      <button class="view-all-btn">View All Campaigns</button>
+    </div>
+  </div>
+</section>
+
+ 
+  
+  
+</section>
+
+<!-- TRUST SECTION -->
+<section class="trust" id="trust">
+  <h2>Why People Trust Us</h2>
+  <p class="sub">We maintain the highest standards of transparency and security</p>
+  <div class="trust-grid">
+    <div><i class="fas fa-shield-alt"></i> Secure Payments</div>
+    <div><i class="fas fa-check-circle"></i> Verified Campaigns</div>
+    <div><i class="fas fa-bolt"></i> Fast Withdrawals</div>
+    <div><i class="fas fa-chart-line"></i> Full Transparency</div>
+    <!-- <div><i class="fas fa-headset"></i> 24/7 Support</div> -->
+    <div><i class="fas fa-rupee-sign"></i> 0% Platform Fee</div>
+  </div>
+</section>
+
+<!-- START CAMPAIGN SECTION -->
+<section class="start-campaign-section" id="start-campaign">
+  <div class="container">
+    <div class="start-campaign-content">
+      <h2>Start Your Campaign Today</h2>
+      <p class="sub">Create a fundraiser in minutes and start receiving donations from people who care</p>
+      
+      <div class="campaign-form-container">
+        <form id="campaignForm" class="campaign-form">
+          <div class="form-group">
+            <label for="campaignTitle">Campaign Title *</label>
+            <input type="text" id="campaignTitle" placeholder="e.g., Medical treatment for my father" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="campaignCategory">Category *</label>
+            <select id="campaignCategory" required>
+              <option value="">Select a category</option>
+              <option value="health">Health & Medical</option>
+              <option value="education">Education</option>
+              <option value="startup">Startup</option>
+              <option value="social">Social Cause</option>
+              <option value="emergency">Emergency</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="campaignGoal">Goal Amount (₹) *</label>
+              <input type="number" id="campaignGoal" placeholder="e.g., 500000" min="1000" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="campaignDuration">Duration (Days) *</label>
+              <select id="campaignDuration" required>
+                <option value="30">30 days</option>
+                <option value="45">45 days</option>
+                <option value="60">60 days</option>
+                <option value="90">90 days</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="campaignStory">Your Story *</label>
+            <textarea id="campaignStory" placeholder="Tell your story... Explain why you need funds and how they will be used." rows="4" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="campaignImage">Campaign Image URL</label>
+            <input type="url" id="campaignImage" placeholder="https://example.com/image.jpg">
+          </div>
+          
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-rocket"></i> Launch Campaign
+          </button>
+        </form>
+        
+        <div class="form-info">
+          <h3><i class="fas fa-lightbulb"></i> Tips for Success</h3>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Write a compelling story</li>
+            <li><i class="fas fa-check-circle"></i> Set a realistic goal</li>
+            <li><i class="fas fa-check-circle"></i> Add high-quality images</li>
+            <li><i class="fas fa-check-circle"></i> Share on social media</li>
+            <li><i class="fas fa-check-circle"></i> Update donors regularly</li>
+          </ul>
+          
+          <div class="success-message" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Campaign Created Successfully!</h3>
+            <p>Your campaign is now live. Share it with friends and family to start receiving donations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOATING DONATE -->
+<div class="floating-donate" onclick="openDonate()">
+  <i class="">₹</i>
+</div>
+
+<!-- DONATE MODAL -->
+<div class="modal" id="donateModal">
+  <div class="modal-box">
+    <div class="form">
+      <h2>Donate Now</h2>
+      <p>Your support can change lives. 100% of your donation goes to the cause.</p>
+      
+      <div class="quick-amounts">
+        <div class="quick-amount" onclick="setAmount(500)">₹500</div>
+        <div class="quick-amount" onclick="setAmount(1000)">₹1000</div>
+        <div class="quick-amount" onclick="setAmount(2000)">₹2000</div>
+        <div class="quick-amount" onclick="setAmount(5000)">₹5000</div>
+        <div class="quick-amount" onclick="setAmount(10000)">₹10,000</div>
+        <div class="quick-amount" onclick="setAmount('other')">Other</div>
+      </div>
+      
+      <input type="number" class="amount" id="amount" placeholder="Enter custom amount (₹)" />
+      <button class="pay-btn" onclick="payNow()">
+        <i class="fas fa-lock"></i> Proceed to Pay
+      </button>
+    </div>
+    <div class="success" id="success">
+      <h2>Payment Successful 🎉</h2>
+      <p>Thank you for your generosity! You will receive a donation receipt via email shortly.</p>
+      <button class="pay-btn" onclick="closeDonate()">
+        <i class="fas fa-check"></i> Close
+      </button>
+    </div>
+  </div>
+</div>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- About Section -->
+    <div class="footer-about">
+      <h3>CrowdFund PW-IOI</h3>
+      <p>Empowering communities and changing lives. Join us in making a difference, one campaign at a time.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Campaigns</a></li>
+        <li><a href="#">Start a Campaign</a></li>
+        <li><a href="#">Donate</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Resources -->
+    <div class="footer-resources">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Guides</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact / Newsletter -->
+    <div class="footer-contact">
+      <h4>Subscribe</h4>
+      <p>Get latest updates about campaigns and initiatives.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="contact-info">📞 +91 98765 43210<br>📧 support@CrowdFund PW-IOI.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 CrowdFund PW-IOI. All rights reserved.</p>
+  </div>
+
+  <!-- Back to Top Button -->
+  <div class="back-to-top" onclick="scrollToTop()">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
